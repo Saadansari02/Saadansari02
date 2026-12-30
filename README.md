@@ -59,18 +59,17 @@ Aspiring Data Scientist | Python Learner | College Student
 
 <p align="center">
   <img src="https://img.shields.io/badge/Days_Completed-7-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Mini_Projects-5-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assignments-30-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Mini_Projects-5-blueviolet?style=for-the-badge">
   <img src="https://img.shields.io/badge/Week_1_Score-95%25-brightgreen?style=for-the-badge">
 </p>
 
 - ✅ Completed Week 1 of Python Programming.
-- 🎯 Scored 95/100 after project corrections.
-- 📝 Scored 20/20 in the conceptual assessment.
-- 💻 Built five practical Python mini projects.
+- 🎯 Achieved 95/100 in the weekly assessment.
+- 📝 Completed 30 practical assignments.
+- 💯 Achieved 100% accuracy in daily quizzes.
+- 🚀 Built five Python mini projects.
 - 📈 Maintaining a consistent learning routine.
-
----
-
 ## 📌 Featured Repository
 
 ### 🚀 My Data Science Journey
